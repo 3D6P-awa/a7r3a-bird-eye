@@ -7,6 +7,8 @@
 > **Nothing is written to Flash.** A camera restart or power loss restores the factory state.  
 > C1 is a research candidate (64×64 windows near threshold, wing false positives, OOB/text false locks, ROI coverage and burst dropout remain). **It is not a finished deliverable.**
 
+> **Not for A7R3 (ILCE-7RM3).** R3 has the same `sa_aed.bin`, but the `av-cam` addresses, thresholds, hooks, `camera/` scripts, C1 weights and this deployment flow are A7R3A-specific; R3 uses different camera-side tools. For R3 see [Qiliyan-Apocalypse/a7r3-bird-eye](https://github.com/Qiliyan-Apocalypse/a7r3-bird-eye).
+
 ---
 
 ## 0. Read first: safety rules

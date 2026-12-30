@@ -14,6 +14,12 @@
 >
 > **Copyright & license**: original content © 2026 3D6P-awa (A7R3A Research Contributors), under the **A7R3A Research Non-Commercial License v1.0** (see [LICENSE](LICENSE)): personal study, non-commercial research and non-profit teaching only; **commercial use, resale, paid redistribution, paywalled/members-only distribution and bundled sales are prohibited without written permission** (contact @3D6P-awa on GitHub). See [DISCLAIMER.md](DISCLAIMER.md) for third-party and Sony rights.
 
+## A7R3 / ILCE-7RM3 compatibility (read first)
+
+- R3 v3.10 and A7R3A have **byte-identical `sa_aed.bin`** (1,080,708 B, SHA-256 `a3e0d18d…e93d`): the SA-AED structure, Stage74 fixed-point model, weight layout, 44B output mapping and model-level analysis in this repository also apply to R3.
+- However, **all function addresses, thresholds, ROI scheduling, `aed_sync9/r9` modules, `camera/` deployment scripts, C1 weights and `DEPLOY.en.md` are A7R3A-specific** and cannot be used directly on R3. R3 has a different `av-cam.bin`; R3 thresholds/ROI are not verified here.
+- R3-specific offline evaluation, V9-R2 Eye, preliminary camera eye-box observations and burst analysis are in the community repository [Qiliyan-Apocalypse/a7r3-bird-eye](https://github.com/Qiliyan-Apocalypse/a7r3-bird-eye). **This repository does not verify on-camera deployment on R3.**
+
 ---
 
 ## 1. One-minute summary
