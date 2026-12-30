@@ -1,5 +1,7 @@
 # A7R3A 鸟眼 C1 部署与测试指南（RAM-only，不写 Flash）
 
+**Languages:** [English](DEPLOY.en.md) | 中文
+
 > 适用：**Sony A7R3A（ILCE-7RM3A），固件 1.00**  
 > 目的：把本仓库的 C1 候选在相机 **RAM** 中临时生效（bind 覆盖 `/usr/sabin/sa_aed.bin`），配合 `aed_sync9` 抓取同 job 数据并验证。  
 > **全程不写 Flash。** 相机重启/断电即恢复原厂。  

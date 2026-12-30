@@ -1,5 +1,7 @@
 # Sony A7R3A Bird-Eye AF — SA-AED Stage74 Retraining & C1 Verification / 鸟眼识别
 
+**Languages:** [English](README.en.md) | 中文
+
 **English summary** — Retraining and hardware verification of the A7R3A bird-eye autofocus model (SA-AED Stage74). C1 (full ep12) is a 1,080,708-byte `sa_aed.bin` candidate whose training/device coordinate convention has been fixed and verified on a real A7R3A (marker load confirmation, PC–device score/point parity). Same-domain holdout: mean 3.04 grid px, hit@3 65.4%, hit@5 84.6% (CUB val 2.89 px). Deployment is RAM-only (tmpfs + bind mount), never flash. It is a research candidate, not a finished product: 64×64 eye windows score low, wing/OOB/text false positives and ROI-coverage / burst-tracking drift remain. Start with [DEPLOY.md](DEPLOY.md) and [docs/已知问题与下一步.md](docs/已知问题与下一步.md). License: non-commercial research only — no commercial use, resale or paid redistribution.
 
 **中文摘要** — A7R3A 鸟眼 AF 模型（SA-AED Stage74）的重训与真机验证。C1（full ep12）是 1,080,708 字节的 `sa_aed.bin` 候选：训练/设备坐标约定已修正并在 A7R3A 真机确认（marker 加载、PC/设备分数与点对齐）；同域留出 3.04 格、hit@3 65.4%、hit@5 84.6%（CUB val 2.89 格）。部署仅走 RAM（tmpfs + bind mount），不写 Flash。它仍是研究候选，不是成品：64×64 眼窗分数偏低、翅羽/OOB/文字假阳、实机 ROI 覆盖不足、连拍移动掉框等问题仍在。先读 [DEPLOY.md](DEPLOY.md) 和 [docs/已知问题与下一步.md](docs/已知问题与下一步.md)。许可：仅限非商业研究——禁止商用、倒卖、转售、付费再分发。
