@@ -1,0 +1,1035 @@
+{
+ "schema": "a7r3a_bird_annotation_r4_v1_qa_clean",
+ "images": [
+  {
+   "name": "DSC07405_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07405_DxO.jpg",
+   "preview": "previews/DSC07405_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07436_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07436_DxO.jpg",
+   "preview": "previews/DSC07436_DxO.jpg",
+   "width": 4522,
+   "height": 3014,
+   "preview_width": 1600,
+   "preview_height": 1066,
+   "scale": 0.35382574082264484,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07473_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07473_DxO.jpg",
+   "preview": "previews/DSC07473_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07474_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07474_DxO.jpg",
+   "preview": "previews/DSC07474_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07480_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07480_DxO.jpg",
+   "preview": "previews/DSC07480_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07485_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07485_DxO.jpg",
+   "preview": "previews/DSC07485_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07494_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07494_DxO.jpg",
+   "preview": "previews/DSC07494_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07495_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07495_DxO.jpg",
+   "preview": "previews/DSC07495_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07503_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07503_DxO.jpg",
+   "preview": "previews/DSC07503_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07565_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07565_DxO.jpg",
+   "preview": "previews/DSC07565_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07589_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07589_DxO.jpg",
+   "preview": "previews/DSC07589_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07590_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07590_DxO.jpg",
+   "preview": "previews/DSC07590_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07610_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07610_DxO.jpg",
+   "preview": "previews/DSC07610_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07683_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07683_DxO.jpg",
+   "preview": "previews/DSC07683_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07711_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07711_DxO.jpg",
+   "preview": "previews/DSC07711_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC07718_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\DSC07718_DxO.jpg",
+   "preview": "previews/DSC07718_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30959752321981426,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "IMG_0308_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.12.6 鸟 JPG\\IMG_0308_DxO.jpg",
+   "preview": "previews/IMG_0308_DxO.jpg",
+   "width": 5184,
+   "height": 3456,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.30864197530864196,
+   "source_dir": "2026.12.6 鸟 JPG"
+  },
+  {
+   "name": "DSC00006_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00006_DxO.jpg",
+   "preview": "previews/DSC00006_DxO.jpg",
+   "width": 7954,
+   "height": 5303,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.20115665074176514,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00018_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00018_DxO.jpg",
+   "preview": "previews/DSC00018_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.2012072434607646,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00020_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00020_DxO.jpg",
+   "preview": "previews/DSC00020_DxO.jpg",
+   "width": 6928,
+   "height": 4618,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.23094688221709006,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00021_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00021_DxO.jpg",
+   "preview": "previews/DSC00021_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.2012072434607646,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00021_DxO_1.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00021_DxO_1.jpg",
+   "preview": "previews/DSC00021_DxO_1.jpg",
+   "width": 7952,
+   "height": 5301,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.2012072434607646,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00033_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00033_DxO.jpg",
+   "preview": "previews/DSC00033_DxO.jpg",
+   "width": 2609,
+   "height": 4638,
+   "preview_width": 900,
+   "preview_height": 1600,
+   "scale": 0.344976282880552,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00034_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00034_DxO.jpg",
+   "preview": "previews/DSC00034_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.2012072434607646,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00035_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00035_DxO.jpg",
+   "preview": "previews/DSC00035_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.2012072434607646,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00035_DxO_1.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00035_DxO_1.jpg",
+   "preview": "previews/DSC00035_DxO_1.jpg",
+   "width": 2982,
+   "height": 5301,
+   "preview_width": 900,
+   "preview_height": 1600,
+   "scale": 0.30182984342576874,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00035_DxO_2.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00035_DxO_2.jpg",
+   "preview": "previews/DSC00035_DxO_2.jpg",
+   "width": 2982,
+   "height": 5301,
+   "preview_width": 900,
+   "preview_height": 1600,
+   "scale": 0.30182984342576874,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00124_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00124_DxO.jpg",
+   "preview": "previews/DSC00124_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.2012072434607646,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00124_DxO_1.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00124_DxO_1.jpg",
+   "preview": "previews/DSC00124_DxO_1.jpg",
+   "width": 7952,
+   "height": 5301,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.2012072434607646,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC00131_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC00131_DxO.jpg",
+   "preview": "previews/DSC00131_DxO.jpg",
+   "width": 6973,
+   "height": 4648,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.2294564749749032,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC09952_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC09952_DxO.jpg",
+   "preview": "previews/DSC09952_DxO.jpg",
+   "width": 6517,
+   "height": 4344,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.24551173852999847,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC09962_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC09962_DxO.jpg",
+   "preview": "previews/DSC09962_DxO.jpg",
+   "width": 6703,
+   "height": 4468,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.23869908995971953,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC09983_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC09983_DxO.jpg",
+   "preview": "previews/DSC09983_DxO.jpg",
+   "width": 4762,
+   "height": 3174,
+   "preview_width": 1600,
+   "preview_height": 1066,
+   "scale": 0.33599328013439733,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC09985_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC09985_DxO.jpg",
+   "preview": "previews/DSC09985_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.2012072434607646,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "DSC09987_DxO.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\DSC09987_DxO.jpg",
+   "preview": "previews/DSC09987_DxO.jpg",
+   "width": 6062,
+   "height": 4041,
+   "preview_width": 1600,
+   "preview_height": 1067,
+   "scale": 0.26393929396238863,
+   "source_dir": "2026.11.15 JPG 鸟"
+  },
+  {
+   "name": "微信图片_20261114155759_48_400.jpg",
+   "path": "E:\\A7R3A\\2026.11.15 JPG 鸟\\微信图片_20261114155759_48_400.jpg",
+   "preview": "previews/微信图片_20261114155759_48_400.jpg",
+   "width": 957,
+   "height": 1695,
+   "preview_width": 903,
+   "preview_height": 1600,
+   "scale": 0.943952802359882,
+   "source_dir": "2026.11.15 JPG 鸟"
+  }
+ ],
+ "annotations": {
+  "DSC07405_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07405_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 2671,
+     "y": 1857
+    },
+    {
+     "x": 2797,
+     "y": 1877
+    },
+    {
+     "x": 2739,
+     "y": 1890
+    }
+   ]
+  },
+  "DSC07436_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07436_DxO.jpg",
+   "width": 4522,
+   "height": 3014,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_left",
+   "pts": [
+    {
+     "x": 1928,
+     "y": 1547
+    },
+    {
+     "x": 1936,
+     "y": 1640
+    }
+   ]
+  },
+  "DSC07473_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07473_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "只有左眼和喙",
+   "eyeCount": "1",
+   "visSide": "screen_left",
+   "pts": [
+    {
+     "x": 2391,
+     "y": 1783
+    },
+    {
+     "x": 2577,
+     "y": 1890
+    }
+   ]
+  },
+  "DSC07474_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07474_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_left",
+   "pts": [
+    {
+     "x": 2617,
+     "y": 1669
+    },
+    {
+     "x": 2796,
+     "y": 1769
+    }
+   ]
+  },
+  "DSC07480_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07480_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "只有单眼",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 2195,
+     "y": 1536
+    },
+    {
+     "x": 2033,
+     "y": 1606
+    }
+   ]
+  },
+  "DSC07485_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07485_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 2632,
+     "y": 1622
+    },
+    {
+     "x": 2417,
+     "y": 1649
+    }
+   ]
+  },
+  "DSC07503_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07503_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "只有单眼和喙",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 2343,
+     "y": 1378
+    },
+    {
+     "x": 2179,
+     "y": 1385
+    }
+   ]
+  },
+  "DSC07565_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07565_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "只有单眼和喙",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 2479,
+     "y": 1669
+    },
+    {
+     "x": 2352,
+     "y": 1731
+    }
+   ]
+  },
+  "IMG_0308_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGIMG_0308_DxO.jpg",
+   "width": 5184,
+   "height": 3456,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 2494,
+     "y": 1543
+    },
+    {
+     "x": 2206,
+     "y": 1580
+    }
+   ]
+  },
+  "DSC00035_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00035_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 3860,
+     "y": 2631
+    },
+    {
+     "x": 3932,
+     "y": 2616
+    }
+   ]
+  },
+  "DSC00035_DxO_1.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00035_DxO_1.jpg",
+   "width": 2982,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 1459,
+     "y": 2631
+    },
+    {
+     "x": 1531,
+     "y": 2616
+    }
+   ]
+  },
+  "DSC00035_DxO_2.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00035_DxO_2.jpg",
+   "width": 2982,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 1459,
+     "y": 2631
+    },
+    {
+     "x": 1531,
+     "y": 2616
+    }
+   ]
+  },
+  "DSC09952_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC09952_DxO.jpg",
+   "width": 6517,
+   "height": 4344,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 3205,
+     "y": 2186
+    },
+    {
+     "x": 3298,
+     "y": 2189
+    },
+    {
+     "x": 3241,
+     "y": 2238
+    }
+   ]
+  },
+  "DSC07494_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07494_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 2649,
+     "y": 1540
+    },
+    {
+     "x": 2500,
+     "y": 1589
+    }
+   ]
+  },
+  "DSC07495_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07495_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 2576,
+     "y": 1522
+    },
+    {
+     "x": 2448,
+     "y": 1570
+    }
+   ]
+  },
+  "DSC07683_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07683_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_left",
+   "pts": [
+    {
+     "x": 2763,
+     "y": 1552
+    },
+    {
+     "x": 2920,
+     "y": 1621
+    }
+   ]
+  },
+  "DSC07711_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07711_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 2346,
+     "y": 1501
+    },
+    {
+     "x": 2129,
+     "y": 1576
+    }
+   ]
+  },
+  "DSC07718_DxO.jpg": {
+   "image": "E:A7R3A6.12.6 鸟 JPGDSC07718_DxO.jpg",
+   "width": 5168,
+   "height": 3445,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 2626,
+     "y": 1434
+    },
+    {
+     "x": 2823,
+     "y": 1457
+    },
+    {
+     "x": 2700,
+     "y": 1499
+    }
+   ]
+  },
+  "DSC00006_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00006_DxO.jpg",
+   "width": 7954,
+   "height": 5303,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_left",
+   "pts": [
+    {
+     "x": 3955,
+     "y": 2602
+    },
+    {
+     "x": 4044,
+     "y": 2740
+    }
+   ]
+  },
+  "DSC00018_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00018_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 3764,
+     "y": 2843
+    },
+    {
+     "x": 3681,
+     "y": 2882
+    }
+   ]
+  },
+  "DSC00020_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00020_DxO.jpg",
+   "width": 6928,
+   "height": 4618,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 3491,
+     "y": 2288
+    },
+    {
+     "x": 3388,
+     "y": 2267
+    }
+   ]
+  },
+  "DSC00021_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00021_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 3656,
+     "y": 2598
+    },
+    {
+     "x": 3566,
+     "y": 2578
+    }
+   ]
+  },
+  "DSC00021_DxO_1.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00021_DxO_1.jpg",
+   "width": 7952,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 3656,
+     "y": 2598
+    },
+    {
+     "x": 3555,
+     "y": 2583
+    }
+   ]
+  },
+  "DSC00033_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00033_DxO.jpg",
+   "width": 2609,
+   "height": 4638,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 1468,
+     "y": 2343
+    },
+    {
+     "x": 1547,
+     "y": 2341
+    }
+   ]
+  },
+  "DSC00034_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00034_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 3859,
+     "y": 2613
+    },
+    {
+     "x": 3770,
+     "y": 2647
+    }
+   ]
+  },
+  "DSC00124_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00124_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 3846,
+     "y": 2451
+    },
+    {
+     "x": 3826,
+     "y": 2308
+    }
+   ]
+  },
+  "DSC00124_DxO_1.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00124_DxO_1.jpg",
+   "width": 7952,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 3846,
+     "y": 2433
+    },
+    {
+     "x": 3826,
+     "y": 2300
+    }
+   ]
+  },
+  "DSC00131_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC00131_DxO.jpg",
+   "width": 6973,
+   "height": 4648,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 3676,
+     "y": 1852
+    },
+    {
+     "x": 3464,
+     "y": 1821
+    }
+   ]
+  },
+  "DSC09962_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC09962_DxO.jpg",
+   "width": 6703,
+   "height": 4468,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "1",
+   "visSide": "screen_right",
+   "pts": [
+    {
+     "x": 3431,
+     "y": 2146
+    },
+    {
+     "x": 3373,
+     "y": 2251
+    }
+   ]
+  },
+  "DSC09983_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC09983_DxO.jpg",
+   "width": 4762,
+   "height": 3174,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 2474,
+     "y": 1982
+    },
+    {
+     "x": 2616,
+     "y": 1963
+    },
+    {
+     "x": 2557,
+     "y": 2021
+    }
+   ]
+  },
+  "DSC09985_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC09985_DxO.jpg",
+   "width": 7952,
+   "height": 5301,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 3585,
+     "y": 4589
+    },
+    {
+     "x": 3716,
+     "y": 4550
+    },
+    {
+     "x": 3637,
+     "y": 4581
+    }
+   ]
+  },
+  "DSC09987_DxO.jpg": {
+   "image": "E:A7R3A6.11.15 JPG 鸟DSC09987_DxO.jpg",
+   "width": 6062,
+   "height": 4041,
+   "reviewer": "user click + lead QA snap 2026-12-30",
+   "notes": "",
+   "eyeCount": "2",
+   "visSide": "",
+   "pts": [
+    {
+     "x": 3050,
+     "y": 2135
+    },
+    {
+     "x": 3192,
+     "y": 2189
+    },
+    {
+     "x": 3120,
+     "y": 2213
+    }
+   ]
+  }
+ }
+}

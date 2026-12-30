@@ -1,0 +1,1 @@
+[ 33.417350] aed_sync9: apply=0 arm_va=<ARM_VA> in_hits=<IN_HITS_VA> out_hits=<OUT_HITS_VA> ring_in=<RING_IN_VA> ring_out=<RING_OUT_VA> cap_info=<CAP_INFO_VA> cap_param=<CAP_PARAM_VA> cap_q=<CAP_Q_VA> frame=<FRAME_VA> frame_max=136320

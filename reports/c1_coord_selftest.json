@@ -1,0 +1,158 @@
+{
+  "status": "OK",
+  "description": "Patched targets use raw=u*16384; C0 predictions stay center=0 and need +8192 to decode.",
+  "checks": {
+    "raw_minus_center0_equals_8192": [
+      8192.0,
+      8192.0
+    ],
+    "device_decode_px": [
+      200.3,
+      111.7
+    ],
+    "device_decode_error_px": [
+      0.0,
+      0.0
+    ],
+    "device_q16_point": [
+      13126861,
+      7320371
+    ],
+    "device_q16_expected": [
+      13126861,
+      7320371
+    ],
+    "device_q16_abs_error": [
+      0,
+      0
+    ],
+    "old_center0_raw": [
+      30.720000000001164,
+      -4945.92
+    ],
+    "old_center0_decoded_under_device_formula_px": [
+      120.30000000000001,
+      31.700000000000003
+    ],
+    "old_center0_expected_half_window_offset_px": [
+      -80.0,
+      -80.0
+    ],
+    "horizontal_flip_matches_16384_minus_x": true,
+    "no_flip_raw": [
+      8222.720000000001,
+      3246.0800000000004
+    ],
+    "flip_raw_p2": [
+      8161.279999999999,
+      3246.0800000000004
+    ]
+  },
+  "models": {
+    "C0_raw_under_device_formula_should_be_half_window_off": {
+      "model": {
+        "kind": "checkpoint",
+        "path": "E:\\Agent\\backbone_work\\bird_eye_train_c1_20261230\\baseline_r4b_calib\\params_ep02.pt",
+        "mode": "all_n0n6",
+        "epoch": 2,
+        "loaded_params": 72
+      },
+      "points": {
+        "count": 26,
+        "mean_grid_px": 44.25950672795025,
+        "median_grid_px": 44.03172503588816,
+        "hit@3_grid_px": 0.0,
+        "hit@5_grid_px": 0.0,
+        "max_grid_px": 52.37875629180358,
+        "mean_dx_grid_px": -29.543743414486627,
+        "mean_dy_grid_px": -32.83089706460987
+      },
+      "score": {
+        "n": 18,
+        "min": 0.024650925770401955,
+        "max": 0.9995232820510864,
+        "mean": 0.5801577742935883,
+        "median": 0.539930522441864,
+        "p90": 0.9786211669445039,
+        "p95": 0.9917865931987763,
+        "p99": 0.9979759442806244,
+        "count_ge_tlow": 11,
+        "frac_ge_tlow": 0.6111111111111112,
+        "count_ge_thigh": 8,
+        "frac_ge_thigh": 0.4444444444444444,
+        "count_ge_0.6": 8,
+        "count_ge_0.9": 7
+      }
+    },
+    "C0_shifted_plus8192_matches_historical_self_consistent_metrics": {
+      "model": {
+        "kind": "checkpoint",
+        "path": "E:\\Agent\\backbone_work\\bird_eye_train_c1_20261230\\baseline_r4b_calib\\params_ep02.pt",
+        "mode": "all_n0n6",
+        "epoch": 2,
+        "loaded_params": 72
+      },
+      "points": {
+        "count": 26,
+        "mean_grid_px": 3.833195943336805,
+        "median_grid_px": 3.1325505355083747,
+        "hit@3_grid_px": 0.46153846153846156,
+        "hit@5_grid_px": 0.8076923076923077,
+        "max_grid_px": 13.374991912105422,
+        "mean_dx_grid_px": 2.456256585513376,
+        "mean_dy_grid_px": -0.8308970646098705
+      },
+      "score": {
+        "n": 18,
+        "min": 0.024650925770401955,
+        "max": 0.9995232820510864,
+        "mean": 0.5801577742935883,
+        "median": 0.539930522441864,
+        "p90": 0.9786211669445039,
+        "p95": 0.9917865931987763,
+        "p99": 0.9979759442806244,
+        "count_ge_tlow": 11,
+        "frac_ge_tlow": 0.6111111111111112,
+        "count_ge_thigh": 8,
+        "frac_ge_thigh": 0.4444444444444444,
+        "count_ge_0.6": 8,
+        "count_ge_0.9": 7
+      }
+    },
+    "factory_under_device_formula": {
+      "model": {
+        "kind": "weights_dir",
+        "path": "E:\\Agent\\另一位R3开发者A协助\\文件2\\sa_aed_weights"
+      },
+      "points": {
+        "count": 26,
+        "mean_grid_px": 5.527454364238675,
+        "median_grid_px": 4.088479656801559,
+        "hit@3_grid_px": 0.38461538461538464,
+        "hit@5_grid_px": 0.5384615384615384,
+        "max_grid_px": 13.94651423412677,
+        "mean_dx_grid_px": 1.5034320662826066,
+        "mean_dy_grid_px": -1.869809324225255
+      },
+      "score": {
+        "n": 18,
+        "min": 0.010040923953056335,
+        "max": 0.9998906850814819,
+        "mean": 0.8134269515673319,
+        "median": 0.9935285151004791,
+        "p90": 0.9996794104576111,
+        "p95": 0.9997195422649383,
+        "p99": 0.9998564565181732,
+        "count_ge_tlow": 15,
+        "frac_ge_tlow": 0.8333333333333334,
+        "count_ge_thigh": 13,
+        "frac_ge_thigh": 0.7222222222222222,
+        "count_ge_0.6": 15,
+        "count_ge_0.9": 12
+      }
+    }
+  },
+  "n_images": 18,
+  "n_eye_points": 26,
+  "targets_in_targets_from_box": "device raw=u*16384, raw=8192 at window centre"
+}

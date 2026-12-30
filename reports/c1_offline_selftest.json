@@ -1,0 +1,60 @@
+{
+  "status": "OK",
+  "all_ok": true,
+  "checks": {
+    "c_MAX_W": {
+      "got": 320,
+      "want": 320,
+      "ok": true
+    },
+    "c_MAX_H": {
+      "got": 213,
+      "want": 213,
+      "ok": true
+    },
+    "c_RING_N": {
+      "got": 32,
+      "want": 32,
+      "ok": true
+    },
+    "c_RING_STRIDE": {
+      "got": 20,
+      "want": 20,
+      "ok": true
+    },
+    "reader_meta_words_1314": true,
+    "reader_frame_chunks_5": true,
+    "meta_layout_sum": true,
+    "frame_max_bytes": true,
+    "frame_chunks_cover_max": true,
+    "synthetic_parse_status_ok": true,
+    "synthetic_same_job_tag_match": true,
+    "synthetic_q_score": true,
+    "synthetic_ring_angles": true,
+    "synthetic_roi_shape": true,
+    "synthetic_frame_136320": true,
+    "bird_eye_stage74_c1_full_ep12_bin": {
+      "size": 1080708,
+      "md5": "b2d8b610d93e7c69cfa83e1bd9406e3f",
+      "sha256": "124E5DCA0B7692377CBB5BAD348C71D4BD67C1B7D36D2BC99394CF8DAF9E566D",
+      "md5_ok": true,
+      "sha_ok": true,
+      "cli_verify_ok": true,
+      "errors": [],
+      "size_ok": true
+    },
+    "bird_eye_stage74_c1_marker_bin": {
+      "size": 1080708,
+      "md5": "6be9a172339c4bd60655d69de8a5d4fa",
+      "sha256": "FFA647F5B19CCEF2DF93F8EE2C00E9F19D61CDD2E8AABD3ABDA2924B710BAFEF",
+      "md5_ok": true,
+      "sha_ok": true,
+      "cli_verify_ok": true,
+      "errors": [],
+      "size_ok": true
+    },
+    "report_C0_shift": true,
+    "report_C1_bin": true,
+    "report_marker_constant": true
+  }
+}

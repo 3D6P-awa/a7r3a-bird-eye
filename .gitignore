@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Generated per-boot kernel modules and build cache (built from live dmesg, never commit)
+cap_src/zigcache/
+cap_src/r9_rearm.c
+cap_src/r9_rearm.o
+cap_src/r9_rearm.ko
+cap_src/r9_read.c
+cap_src/r9_read.o
+cap_src/r9_read.ko
+cap_src/meta_r9_rearm.S
+cap_src/meta_r9_rearm.o
+cap_src/meta_r9_read.S
+cap_src/meta_r9_read.o
+
+# Per-boot dmesg address file and runtime capture outputs (repo root only;
+# hardware_captures/r9_capture_* are archived evidence and must stay tracked)
+/r9_sync_dmesg.txt
+/r9_capture/
+/r9_capture_*/

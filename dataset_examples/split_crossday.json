@@ -1,0 +1,38 @@
+{
+ "train": [
+  "DSC07405_DxO.jpg",
+  "DSC07436_DxO.jpg",
+  "DSC07473_DxO.jpg",
+  "DSC07474_DxO.jpg",
+  "DSC07480_DxO.jpg",
+  "DSC07485_DxO.jpg",
+  "DSC07494_DxO.jpg",
+  "DSC07495_DxO.jpg",
+  "DSC07503_DxO.jpg",
+  "DSC07565_DxO.jpg",
+  "DSC07683_DxO.jpg",
+  "DSC07711_DxO.jpg",
+  "DSC07718_DxO.jpg",
+  "IMG_0308_DxO.jpg"
+ ],
+ "val": [
+  "DSC00006_DxO.jpg",
+  "DSC00018_DxO.jpg",
+  "DSC00020_DxO.jpg",
+  "DSC00021_DxO.jpg",
+  "DSC00021_DxO_1.jpg",
+  "DSC00033_DxO.jpg",
+  "DSC00034_DxO.jpg",
+  "DSC00035_DxO.jpg",
+  "DSC00035_DxO_1.jpg",
+  "DSC00035_DxO_2.jpg",
+  "DSC00124_DxO.jpg",
+  "DSC00124_DxO_1.jpg",
+  "DSC00131_DxO.jpg",
+  "DSC09952_DxO.jpg",
+  "DSC09962_DxO.jpg",
+  "DSC09983_DxO.jpg",
+  "DSC09985_DxO.jpg",
+  "DSC09987_DxO.jpg"
+ ]
+}

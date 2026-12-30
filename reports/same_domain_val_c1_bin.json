@@ -1,0 +1,92 @@
+{
+  "checked_at": "2026-12-30T19:17:18+08:00",
+  "manifest": "E:\\Agent\\backbone_work\\bird_eye_train_c1_20261230\\dataset\\same_domain_val.csv",
+  "thresholds": {
+    "tlow": 0.4928,
+    "thigh": 0.8
+  },
+  "status": "OK",
+  "n_images": 18,
+  "n_pair": 8,
+  "n_single": 10,
+  "models": {
+    "C1_bin": {
+      "model": {
+        "kind": "weights_dir",
+        "path": "E:\\Agent\\backbone_work\\bird_eye_train_c1_20261230\\work\\bird_eye_stage74_c1_full_ep12_weights"
+      },
+      "n_eye_points": 26,
+      "all_eyes": {
+        "count": 26,
+        "mean_grid_px": 3.0435309751531565,
+        "median_grid_px": 2.179086357526198,
+        "p90_grid_px": 5.684384974758583,
+        "p95_grid_px": 8.929325216859182,
+        "max_grid_px": 10.32129127463681,
+        "hit@3_grid_px": 0.6538461538461539,
+        "hit@5_grid_px": 0.8461538461538461,
+        "mean_abs_px": 17.19037458782869,
+        "median_abs_px": 12.78703666138479,
+        "p90_abs_px": 32.09798311409183,
+        "hit@3_abs_px": 0.0,
+        "hit@5_abs_px": 0.07692307692307693,
+        "mean_roi_norm": 0.04755517148676807,
+        "median_roi_norm": 0.03404822433634684,
+        "p90_roi_norm": 0.08881851523060286
+      },
+      "score": {
+        "n": 18,
+        "min": 0.038472730666399,
+        "max": 0.9954738020896912,
+        "mean": 0.5530848498973582,
+        "median": 0.6426778733730316,
+        "p90": 0.9772687017917633,
+        "p95": 0.9804167807102203,
+        "p99": 0.992462397813797,
+        "count_ge_tlow": 10,
+        "frac_ge_tlow": 0.5555555555555556,
+        "count_ge_thigh": 7,
+        "frac_ge_thigh": 0.3888888888888889,
+        "count_ge_0.6": 9,
+        "count_ge_0.9": 3
+      },
+      "pair_eyes": {
+        "count": 16,
+        "mean_grid_px": 2.509594275803397,
+        "median_grid_px": 2.1391655130560534,
+        "p90_grid_px": 3.7084925322384104,
+        "p95_grid_px": 4.178582068104257,
+        "max_grid_px": 5.148104675483341,
+        "hit@3_grid_px": 0.6875,
+        "hit@5_grid_px": 0.9375,
+        "mean_abs_px": 12.105909651876141,
+        "median_abs_px": 9.689249181235834,
+        "p90_abs_px": 22.075877550592843,
+        "hit@3_abs_px": 0.0,
+        "hit@5_abs_px": 0.0625,
+        "mean_roi_norm": 0.039212410559428076,
+        "median_roi_norm": 0.033424461141500834,
+        "p90_roi_norm": 0.05794519581622516
+      },
+      "single_eyes": {
+        "count": 10,
+        "mean_grid_px": 3.8978296941127732,
+        "median_grid_px": 2.2199714573746685,
+        "p90_grid_px": 9.881119805484552,
+        "p95_grid_px": 10.10120554006068,
+        "max_grid_px": 10.32129127463681,
+        "hit@3_grid_px": 0.6,
+        "hit@5_grid_px": 0.7,
+        "mean_abs_px": 25.325518485352767,
+        "median_abs_px": 14.568562689021263,
+        "p90_abs_px": 62.55894878313159,
+        "hit@3_abs_px": 0.0,
+        "hit@5_abs_px": 0.1,
+        "mean_roi_norm": 0.06090358897051208,
+        "median_roi_norm": 0.034687054021479195,
+        "p90_roi_norm": 0.15439249696069612
+      },
+      "per_image_csv": "E:\\Agent\\backbone_work\\bird_eye_train_c1_20261230\\reports\\same_domain_val_predictions_C1_bin.csv"
+    }
+  }
+}

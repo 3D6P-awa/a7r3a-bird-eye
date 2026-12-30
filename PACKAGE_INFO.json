@@ -1,0 +1,15 @@
+{
+  "status": "OK",
+  "share_dir": "E:\\Agent\\A7R3A_C1_share_20261230",
+  "zip": "E:\\Agent\\A7R3A_C1_share_20261230.zip",
+  "zip_hash_note": "final zip hash is in the sibling .zip.sha256 file",
+  "file_count": 403,
+  "unzipped_bytes": 13022105,
+  "built_at": "2026-12-30T22:51:58+08:00",
+  "excluded": [
+    "1.4GB caches",
+    "generated boot-address r9_rearm/r9_read modules",
+    "other R4 intermediate candidates/checkpoints",
+    "all raw training images"
+  ]
+}

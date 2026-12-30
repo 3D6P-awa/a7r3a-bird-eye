@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-12-30T00:55:07+08:00",
+  "status": "ANNOTATIONS_READY",
+  "note": "已转换并写出同域 train/val manifest。",
+  "inputs_checked": [
+    "E:\\Agent\\backbone_work\\bird_eye_train_r4_20261230\\dataset\\a7r3a_annotations_r4_clean.json"
+  ],
+  "inputs_found": [
+    "E:\\Agent\\backbone_work\\bird_eye_train_r4_20261230\\dataset\\a7r3a_annotations_r4_clean.json"
+  ],
+  "annotated_images": 32,
+  "n_pair": 10,
+  "n_single": 22,
+  "r2_template": "E:\\Agent\\backbone_work\\bird_eye_train_r2_20261229\\dataset\\a7r3a_annotation_template.csv",
+  "r2_pack": "E:\\Agent\\backbone_work\\bird_eye_train_r2_20261229\\work\\annotation_pack\\index.html",
+  "sources": [
+    "E:\\Agent\\backbone_work\\bird_eye_train_r4_20261230\\dataset\\a7r3a_annotations_r4_clean.json"
+  ],
+  "conversion": {
+    "n_images": 32,
+    "n_pair": 10,
+    "n_single": 22,
+    "n_train": 14,
+    "n_val": 18,
+    "train_images": [
+      "DSC07405_DxO.jpg",
+      "DSC07436_DxO.jpg",
+      "DSC07473_DxO.jpg",
+      "DSC07474_DxO.jpg",
+      "DSC07480_DxO.jpg",
+      "DSC07485_DxO.jpg",
+      "DSC07494_DxO.jpg",
+      "DSC07495_DxO.jpg",
+      "DSC07503_DxO.jpg",
+      "DSC07565_DxO.jpg",
+      "DSC07683_DxO.jpg",
+      "DSC07711_DxO.jpg",
+      "DSC07718_DxO.jpg",
+      "IMG_0308_DxO.jpg"
+    ],
+    "val_images": [
+      "DSC00006_DxO.jpg",
+      "DSC00018_DxO.jpg",
+      "DSC00020_DxO.jpg",
+      "DSC00021_DxO.jpg",
+      "DSC00021_DxO_1.jpg",
+      "DSC00033_DxO.jpg",
+      "DSC00034_DxO.jpg",
+      "DSC00035_DxO.jpg",
+      "DSC00035_DxO_1.jpg",
+      "DSC00035_DxO_2.jpg",
+      "DSC00124_DxO.jpg",
+      "DSC00124_DxO_1.jpg",
+      "DSC00131_DxO.jpg",
+      "DSC09952_DxO.jpg",
+      "DSC09962_DxO.jpg",
+      "DSC09983_DxO.jpg",
+      "DSC09985_DxO.jpg",
+      "DSC09987_DxO.jpg"
+    ],
+    "manifest": "E:\\Agent\\backbone_work\\bird_eye_train_r4_20261230\\dataset\\a7r3a_annotations_manifest.csv",
+    "train_csv": "E:\\Agent\\backbone_work\\bird_eye_train_r4_20261230\\dataset\\same_domain_train.csv",
+    "val_csv": "E:\\Agent\\backbone_work\\bird_eye_train_r4_20261230\\dataset\\same_domain_val.csv"
+  }
+}
