@@ -5,6 +5,8 @@
 > **当前状态：C1（坐标修复版）已真机确认“权重确实加载 + 坐标公式正确 + 同 job PC/设备对拍一致”，但仍不是可直接交付的成品。** 已知问题：64×64 含眼窗分数贴阈值、翅羽/体侧假阳、OOB 边缘与文字/帽沿误锁、实机 ROI 覆盖不足、驱动模式连拍移动相机时对焦框会离开鸟眼。
 >
 > **安全警告**：全部实验仅通过 `/tmp_bt` tmpfs + `mount -o bind` 在 RAM 覆盖 `/usr/sabin/sa_aed.bin`，**从不写 Flash**。重启相机即恢复原厂。`aed_sync9.ko` 安装后**不可 rmmod**（需断电重启清除）；旧启动地址编译的 `r9_read/r9_rearm` 模块曾导致内核崩溃、相机重启。**不熟悉流程请勿上机。**
+>
+> **版权与许可**：原创内容版权 © 2026 3D6P-awa（A7R3A Research Contributors），采用《A7R3A 研究非商业许可 v1.0》（见 [LICENSE](LICENSE)）：仅限个人学习、非商业研究与非营利教学；**未经书面许可禁止商用、倒卖、转售、付费再分发、付费墙/会员分发及打包销售**（商业授权请联系 GitHub @3D6P-awa）。第三方/上游内容与 Sony 权利见 [DISCLAIMER.md](DISCLAIMER.md)。
 
 ---
 
@@ -136,7 +138,15 @@ $r  = 'E:\Agent\backbone_work\bird_eye_train_c1_20261230'  # 本仓库/工作区
 
 ---
 
-## 8. 相关研究归档
+## 8. 版权与许可
+
+- 原创内容（文档、脚本、配置、训练产物、候选权重等）版权 © 2026 3D6P-awa（A7R3A Research Contributors），采用 **《A7R3A 研究非商业许可 v1.0》**（见 [LICENSE](LICENSE)）。
+- 仅限个人学习、非商业研究与非营利教学；**未经书面许可，禁止商用、倒卖、转售、付费再分发、付费墙/会员分发、打包销售或以任何方式收费提供**（商业授权请联系 GitHub @3D6P-awa）。
+- 第三方/上游内容与 Sony 固件/原厂权重权利归各自权利人；详见 [DISCLAIMER.md](DISCLAIMER.md)。本仓库不分发原厂固件。
+
+---
+
+## 9. 相关研究归档
 
 - `3D6P-awa/a7r3a-aed-dsp-re`：SA-AED 识别链逆向、Stage74 定点模型、阈值与 FC_YC_FACE_INFO 结构。
 - `3D6P-awa/a7r3a-af-enhance`：AF 增强假设、识别辅助与扩展菜单移植。
