@@ -16,11 +16,11 @@
 >
 > **Copyright & license**: original content © 2026 3D6P-awa (A7R3A Research Contributors), under the **A7R3A Research Non-Commercial License v1.0** (see [LICENSE](LICENSE)): personal study, non-commercial research and non-profit teaching only; **commercial use, resale, paid redistribution, paywalled/members-only distribution and bundled sales are prohibited without written permission** (contact @3D6P-awa on GitHub). See [DISCLAIMER.md](DISCLAIMER.md) for third-party and Sony rights.
 
-## A7R3 / ILCE-7RM3 compatibility (read first)
+## A7R3 / ILCE-7RM3 compatibility
 
-- R3 v3.10 and A7R3A have **byte-identical `sa_aed.bin`** (1,080,708 B, SHA-256 `a3e0d18d…e93d`): the SA-AED structure, Stage74 fixed-point model, weight layout, 44B output mapping and model-level analysis in this repository also apply to R3.
-- However, **all function addresses, thresholds, ROI scheduling, `aed_sync9/r9` modules, `camera/` deployment scripts, C1 weights and `DEPLOY.en.md` are A7R3A-specific** and cannot be used directly on R3. R3 has a different `av-cam.bin`; R3 thresholds/ROI are not verified here.
-- R3-specific offline evaluation, V9-R2 Eye, preliminary camera eye-box observations and burst analysis are in the community repository [Qiliyan-Apocalypse/a7r3-bird-eye](https://github.com/Qiliyan-Apocalypse/a7r3-bird-eye). **This repository does not verify on-camera deployment on R3.**
+- R3 v3.10 and A7R3A have **byte-identical `sa_aed.bin`** (1,080,708 B, SHA-256 `a3e0d18d…e93d`): the SA-AED structure, Stage74 fixed-point model, weight layout, 44B output mapping, model-level analysis **and the C1 weights** in this repository are applicable to R3; **R3 has already been tested successfully (community report)**.
+- The **camera-side scripts** (`av-cam` addresses, thresholds, ROI scheduling, `aed_sync9/r9`, `camera/` deployment flow) are written for **A7R3A fw 1.00**. R3 has a different `av-cam.bin`; on R3, use the corresponding R3 tools/flow and check the R3-specific thresholds and ROI.
+- R3-specific offline evaluation, V9-R2 Eye, on-camera eye-box and burst analysis are in the community repository [Qiliyan-Apocalypse/a7r3-bird-eye](https://github.com/Qiliyan-Apocalypse/a7r3-bird-eye).
 
 ---
 

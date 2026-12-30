@@ -18,11 +18,11 @@
 >
 > **版权与许可**：原创内容版权 © 2026 3D6P-awa（A7R3A Research Contributors），采用《A7R3A 研究非商业许可 v1.0》（见 [LICENSE](LICENSE)）：仅限个人学习、非商业研究与非营利教学；**未经书面许可禁止商用、倒卖、转售、付费再分发、付费墙/会员分发及打包销售**（商业授权请联系 GitHub @3D6P-awa）。第三方/上游内容与 Sony 权利见 [DISCLAIMER.md](DISCLAIMER.md)。
 
-## R3 / ILCE-7RM3 适用性（先看）
+## R3 / ILCE-7RM3 适用性
 
-- R3 v3.10 和 A7R3A 的 `sa_aed.bin` **逐字节相同**（1,080,708 B，SHA-256 `a3e0d18d…e93d`）：本仓库的 SA-AED 结构、Stage74 定点、权重布局、44B 输出映射和模型层分析方法可跨 R3 参考。
-- 但**本仓库的函数地址、阈值、ROI 调度、`aed_sync9/r9` 模块、`camera/` 部署脚本、C1 权重和 `DEPLOY.md` 都是 A7R3A 专用**，不能直接用于 R3；R3 的 `av-cam.bin` 不同，阈值/ROI 也尚未在 R3 上验证。
-- R3 的离线评测、V9-R2 Eye、初步真机眼框/连拍分析见社区仓库 [Qiliyan-Apocalypse/a7r3-bird-eye](https://github.com/Qiliyan-Apocalypse/a7r3-bird-eye)。**本仓库不验证 R3 机内部署。**
+- R3 v3.10 和 A7R3A 的 `sa_aed.bin` **逐字节相同**（1,080,708 B，SHA-256 `a3e0d18d…e93d`）：本仓库的 SA-AED 结构、Stage74 定点、权重布局、44B 输出映射、模型层分析方法以及 **C1 权重**均可用于 R3；**R3 上已有成功试验（社区反馈）**。
+- **相机侧脚本**（`av-cam` 地址、阈值、ROI 调度、`aed_sync9/r9`、`camera/` 部署流程）按 **A7R3A fw 1.00** 编写；R3 的 `av-cam.bin` 不同，上机请使用对应的 R3 工具/流程，并参考 R3 侧的阈值与 ROI 实测。
+- R3 的离线评测、V9-R2 Eye、真机眼框/连拍分析见社区仓库 [Qiliyan-Apocalypse/a7r3-bird-eye](https://github.com/Qiliyan-Apocalypse/a7r3-bird-eye)。
 
 ---
 

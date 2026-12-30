@@ -7,7 +7,7 @@
 > **全程不写 Flash。** 相机重启/断电即恢复原厂。  
 > C1 是研究候选（仍有 64×64 压阈值、翅羽假阳、OOB/文字误锁、ROI 覆盖与连拍掉框问题），**不是可直接交付的成品**。
 
-> **不适用于 A7R3（ILCE-7RM3）**：R3 的 `sa_aed.bin` 虽然相同，但本指南的 `av-cam` 地址、阈值、hook、`camera/` 脚本、C1 权重和部署流程均为 A7R3A 专用；R3 的相机侧工具不同。R3 参考 [Qiliyan-Apocalypse/a7r3-bird-eye](https://github.com/Qiliyan-Apocalypse/a7r3-bird-eye)。
+> **R3（ILCE-7RM3）说明**：R3 的 `sa_aed.bin` 与 A7R3A 相同，C1 权重与模型层同样适用；**R3 上已有成功试验（社区反馈）**。不过本指南的 `av-cam` 地址、阈值、hook、`camera/` 脚本与部署流程按 A7R3A fw 1.00 编写；R3 上机请使用 R3 侧对应工具/流程，并参考 [Qiliyan-Apocalypse/a7r3-bird-eye](https://github.com/Qiliyan-Apocalypse/a7r3-bird-eye)。
 
 ---
 
