@@ -32,6 +32,8 @@
 
 Clone/extract this repository to any writable directory; `$r` below means the repo root. The scripts resolve paths as "repo root = C1 working directory" (parent of `camera/`). `candidates/`, `scripts/`, `cap_src/`, `baseline_r4b_calib/`, and `work/` live under the repo root and are used directly.
 
+> Only need the model bin? Download `bird_eye_stage74_c1_full_ep12.bin` from the [v0.1-c1 Release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) and place it at `candidates\bird_eye_stage74_c1_full_ep12.bin` in the repository. The deployment scripts, hook and verification tools are still in this repository; the Release just saves you from searching the tree.
+
 External dependency paths default to the original workspace `E:\Agent` and can be overridden with environment variables (set in the same PowerShell session):
 
 | Variable | Meaning | Default |

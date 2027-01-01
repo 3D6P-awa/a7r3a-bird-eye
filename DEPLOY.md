@@ -32,6 +32,8 @@
 
 把本仓库克隆/解压到任意可写目录；后文用 `$r` 表示仓库根目录。脚本已按“仓库根 = C1 工作目录”解析路径（`camera/` 的上一级），并且：
 
+> 只想下载模型 bin：可从 [v0.1-c1 Release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) 取 `bird_eye_stage74_c1_full_ep12.bin`，再放到仓库的 `candidates\bird_eye_stage74_c1_full_ep12.bin`。部署脚本、hook 与验证工具仍在本仓库中，直下 bin 只是不用在仓库里翻找文件。
+
 - `candidates/`、`scripts/`、`cap_src/`、`baseline_r4b_calib/`、`work/` 都在仓库根下，脚本直接使用。
 - 外部依赖位置默认沿用原工作区 `E:\Agent`，可用环境变量覆盖（在同一个 PowerShell 会话里设置）：
 
