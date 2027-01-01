@@ -1,6 +1,10 @@
-# Sony A7R3A Bird-Eye AF — SA-AED Stage74 Retraining & C1 Verification / 鸟眼识别
+# Sony A7R3A Bird-Eye AF — SA-AED Stage74 · C1 & C2_offset / 鸟眼识别
 
 **Languages:** [English](README.en.md) | 中文
+
+**[C2_offset 实验版](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.2-c2-offset)** · [下载 BIN](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/bird_eye_stage74_c2_offset.bin) · [模型说明与对照结果](docs/C2_offset.md)
+
+在含眼裁剪上，低阈值命中率从 50.70% 提高到 57.38%。首次真机试用未感到明显改善，尚未确认 AF 引擎是否使用了新权重。C1 继续作为基线。
 
 **下载 C1 模型：** [v0.1-c1 Release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) — 直接下载 [`bird_eye_stage74_c1_full_ep12.bin`](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.1-c1/bird_eye_stage74_c1_full_ep12.bin)（1,080,708 B；SHA-256 `124E5DCA…566D`）。发布页同时附完整权重 NPZ、manifest、CLI verify 与可写键表。
 

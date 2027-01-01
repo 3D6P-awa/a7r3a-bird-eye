@@ -1,6 +1,10 @@
-# Sony A7R3A Bird-Eye AF — SA-AED Stage74 Retraining & C1 Verification
+# Sony A7R3A Bird-Eye AF — SA-AED Stage74 · C1 & C2_offset
 
 **English** | [中文](README.md)
+
+**[C2_offset pre-release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.2-c2-offset)** · [Download BIN](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/bird_eye_stage74_c2_offset.bin) · [Model card and results](docs/C2_offset.md)
+
+Offline hit rate on annotated eye crops rose from 50.70% to 57.38%. The first camera trial showed no clear improvement. AF weight consumption remains unverified. C1 remains the baseline.
 
 **Download C1 model:** [v0.1-c1 Release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) — direct [`bird_eye_stage74_c1_full_ep12.bin`](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.1-c1/bird_eye_stage74_c1_full_ep12.bin) (1,080,708 B; SHA-256 `124E5DCA…566D`). The release also carries the complete int16 weights NPZ, manifest, CLI verify JSON and writable-keys list.
 
