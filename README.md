@@ -1,12 +1,24 @@
-# Sony A7R3A Bird-Eye AF — SA-AED Stage74 · C1 & C2_offset / 鸟眼识别
+# Peregrine AF · 游隼 | Sony A7R3A 鸟眼识别
 
-**Languages:** [English](README.en.md) | 中文
+[English](README.en.md) | 中文
 
-**[C2_offset 实验版](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.2-c2-offset)** · [下载 BIN](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/bird_eye_stage74_c2_offset.bin) · [模型说明与对照结果](docs/C2_offset.md)
+## 游隼系列版本对照
+
+| 系列版本 | 原名称 | 状态 |
+|---|---|---|
+| [Peregrine P1](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) | `C1 full ep12` | 已在 A7R3A 上验证权重加载和坐标输出，作为对照基线 |
+| [Peregrine P2](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.2-c2-offset) | `C2_offset` | 实验预发布版，强化偏心定位。实机自动对焦改善尚未确认 |
+| [Peregrine P3](docs/Peregrine_P3.md) | `deep17_c1_budget` | 整图搜索强化版；独立离线评测完成，尚未实机验证 |
+
+P1 和 P2 沿用原发布标签、文件名和 SHA-256 校验值。下文及历史报告中的 C1 和 C2_offset 分别对应 P1 和 P2。P3 是系列代号，具体训练轮次另行记录。
+
+**Peregrine P3 离线评测**：主版在固定阈值测试中命中 5,974/7,781 张鸟图（76.78%），背景触发 327/6,644（4.92%）。同一离线测试集上的 C2 为 47.18%，C1 为 37.37%。模型尚未在 A7R3A 上验证，当前仓库也未提供 P3 可下载模型文件。详情见 [P3 模型说明与验收边界](docs/Peregrine_P3.md)。
+
+**[Peregrine P2（C2_offset）实验版](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.2-c2-offset)** · [下载 BIN](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/bird_eye_stage74_c2_offset.bin) · [模型说明与对照结果](docs/C2_offset.md)
 
 在含眼裁剪上，低阈值命中率从 50.70% 提高到 57.38%。首次真机试用未感到明显改善，尚未确认 AF 引擎是否使用了新权重。C1 继续作为基线。
 
-**下载 C1 模型：** [v0.1-c1 Release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) — 直接下载 [`bird_eye_stage74_c1_full_ep12.bin`](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.1-c1/bird_eye_stage74_c1_full_ep12.bin)（1,080,708 B；SHA-256 `124E5DCA…566D`）。发布页同时附完整权重 NPZ、manifest、CLI verify 与可写键表。
+**下载 Peregrine P1（C1）** [v0.1-c1 Release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) — 直接下载 [`bird_eye_stage74_c1_full_ep12.bin`](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.1-c1/bird_eye_stage74_c1_full_ep12.bin)（1,080,708 B；SHA-256 `124E5DCA…566D`）。发布页同时附完整权重 NPZ、manifest、CLI verify 与可写键表。
 
 **English summary** — Retraining and hardware verification of the A7R3A bird-eye autofocus model (SA-AED Stage74). C1 (full ep12) is a 1,080,708-byte `sa_aed.bin` candidate whose training/device coordinate convention has been fixed and verified on a real A7R3A (marker load confirmation, PC–device score/point parity). Same-domain holdout: mean 3.04 grid px, hit@3 65.4%, hit@5 84.6% (CUB val 2.89 px). Deployment is RAM-only (tmpfs + bind mount), never flash. It is a research candidate, not a finished product: 64×64 eye windows score low, wing/OOB/text false positives and ROI-coverage / burst-tracking drift remain. Start with [DEPLOY.md](DEPLOY.md) and [docs/已知问题与下一步.md](docs/已知问题与下一步.md). License: non-commercial research only — no commercial use, resale or paid redistribution.
 
@@ -42,7 +54,7 @@
   - 翅羽/体侧假阳 **0.805786**（过 Thigh 0.8）；OOB 画外边缘 **0.679703**（过 Tlow）；用户现场还观察到锁文字/帽沿；
   - C1 第一轮实机 ring 最近 32 个 job 中**没有一个 ROI 覆盖眼中心**；同帧 PC 扫描却有 65 个含眼窗 ≥ Tlow；
   - 驱动模式连拍（Hi+/Hi/Mid/Lo）移动相机时对焦框会离开鸟眼（现场观察，机制待 `aed_sync9` ring 实测，见 `docs/已知问题与下一步.md`）。
-- **下一步是 C2**：从 C1 checkpoint 继续，**不要改坐标约定**；做硬负例 + 64×64 偏心正例 + ROI 覆盖/单眼头/阈值校准。不要用 marker 当成品，不要靠单纯降阈值。
+- **P1 阶段制定的 P2 训练计划**：从 C1 checkpoint 继续，**不要改坐标约定**；做硬负例 + 64×64 偏心正例 + ROI 覆盖/单眼头/阈值校准。不要用 marker 当成品，不要靠单纯降阈值。
 
 ---
 
@@ -50,7 +62,7 @@
 
 | 版本 | 定位 | 文件 | MD5 | SHA-256 |
 |---|---|---|---|---|
-| **C1 full ep12** | **当前最后一版 / 坐标修复验证候选 / C2 起点** | `candidates/bird_eye_stage74_c1_full_ep12.bin` | `b2d8b610d93e7c69cfa83e1bd9406e3f` | `124E5DCA0B7692377CBB5BAD348C71D4BD67C1B7D36D2BC99394CF8DAF9E566D` |
+| **C1 full ep12** | **P1 / 坐标修复验证候选 / P2 起点** | `candidates/bird_eye_stage74_c1_full_ep12.bin` | `b2d8b610d93e7c69cfa83e1bd9406e3f` | `124E5DCA0B7692377CBB5BAD348C71D4BD67C1B7D36D2BC99394CF8DAF9E566D` |
 | marker | **仅用于加载验证**（score 恒 ≈0.9996645），不可当成品 | `candidates/bird_eye_stage74_c1_marker.bin` | `6be9a172339c4bd60655d69de8a5d4fa` | `FFA647F5B19CCEF2DF93F8EE2C00E9F19D61CDD2E8AABD3ABDA2924B710BAFEF` |
 | C0 r4b_ep02 | 对照基线（中心=0 旧约定） | `candidates/bird_eye_stage74_r4b_ep02.bin` | `7e2d75179a3c100561ecf0922709a87a` | `E4238B72FE8601C7A68BD692FBF997801ECB00017DC3991F08B416A2DDE4F1C1` |
 | 原厂 | 回退基准（**不随本仓库分发**） | 相机 `/usr/sabin/sa_aed.bin` | `4c22de8c53b0a77f63e843bd7675f401` | `a3e0d18dea450b1faf49ace7cba0ba1eb1cd3f118b88d21e076438b584a2e93d` |

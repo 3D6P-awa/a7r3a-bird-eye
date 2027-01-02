@@ -1,12 +1,24 @@
-# Sony A7R3A Bird-Eye AF — SA-AED Stage74 · C1 & C2_offset
+# Peregrine AF · 游隼 | Bird-Eye Autofocus for Sony A7R3A
 
 **English** | [中文](README.md)
 
-**[C2_offset pre-release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.2-c2-offset)** · [Download BIN](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/bird_eye_stage74_c2_offset.bin) · [Model card and results](docs/C2_offset.md)
+## Peregrine model versions
+
+| Version | Original name | Status |
+|---|---|---|
+| [Peregrine P1](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) | `C1 full ep12` | Baseline with model loading and coordinate output verified on the A7R3A |
+| [Peregrine P2](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.2-c2-offset) | `C2_offset` | Experimental prerelease for off-center crops. Camera AF gains remain unconfirmed. |
+| [Peregrine P3](docs/Peregrine_P3.md) | `deep17_c1_budget` | Full-frame search candidate with independent offline evaluation complete; not tested on camera |
+
+P1 and P2 retain their original release tags, filenames and SHA-256 checksums. Earlier reports refer to them as C1 and C2_offset respectively. P3 identifies the model generation. Training rounds are tracked separately.
+
+**Peregrine P3 offline evaluation:** the main candidate hit 5,974/7,781 bird images (76.78%) at the fixed test threshold, with background triggers on 327/6,644 images (4.92%). C2 scored 47.18% and C1 scored 37.37% on the same offline test. P3 has not been tested on an A7R3A, and this repository does not yet host a downloadable P3 model. See the [P3 model card and acceptance limits](docs/Peregrine_P3.md).
+
+**[Peregrine P2 (C2_offset) pre-release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.2-c2-offset)** · [Download BIN](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/bird_eye_stage74_c2_offset.bin) · [Model card and results](docs/C2_offset.md)
 
 Offline hit rate on annotated eye crops rose from 50.70% to 57.38%. The first camera trial showed no clear improvement. AF weight consumption remains unverified. C1 remains the baseline.
 
-**Download C1 model:** [v0.1-c1 Release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) — direct [`bird_eye_stage74_c1_full_ep12.bin`](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.1-c1/bird_eye_stage74_c1_full_ep12.bin) (1,080,708 B; SHA-256 `124E5DCA…566D`). The release also carries the complete int16 weights NPZ, manifest, CLI verify JSON and writable-keys list.
+**Download Peregrine P1 (C1)** [v0.1-c1 Release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.1-c1) — direct [`bird_eye_stage74_c1_full_ep12.bin`](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.1-c1/bird_eye_stage74_c1_full_ep12.bin) (1,080,708 B; SHA-256 `124E5DCA…566D`). The release also carries the complete int16 weights NPZ, manifest, CLI verify JSON and writable-keys list.
 
 **Summary** — Retraining and hardware verification of the A7R3A bird-eye autofocus model (SA-AED Stage74). C1 (full ep12) is a 1,080,708-byte `sa_aed.bin` candidate whose training/device coordinate convention has been fixed and verified on a real A7R3A (marker load confirmation, PC–device score/point parity). Same-domain holdout: mean 3.04 grid px, hit@3 65.4%, hit@5 84.6% (CUB val 2.89 px). Deployment is RAM-only (tmpfs + bind mount), never flash. It is a research candidate, not a finished product: 64×64 eye windows score low, wing/OOB/text false positives and ROI-coverage / burst-tracking drift remain. Start with [DEPLOY.en.md](DEPLOY.en.md) and the Chinese notes [docs/已知问题与下一步.md](docs/已知问题与下一步.md). License: non-commercial research only — no commercial use, resale or paid redistribution.
 
@@ -40,7 +52,7 @@ Offline hit rate on annotated eye crops rose from 50.70% to 57.38%. The first ca
   - wing/body false positive **0.805786** (above Thigh 0.8); out-of-bounds edge **0.679703** (above Tlow); users also observed locks on text/hat edges;
   - in the first C1 hardware ring, **none of the latest 32 jobs' ROIs covered the eye center**, while a PC scan of the same frame found 65 eye-containing windows ≥ Tlow;
   - during drive-mode burst shooting (Hi+/Hi/Mid/Lo) while moving the camera, the focus box leaves the bird eye (field observation; mechanism still to be measured with `aed_sync9` rings — see `docs/已知问题与下一步.md`).
-- **Next step: C2** — continue from the C1 checkpoint, **do not change the coordinate convention**; add hard negatives, 64×64 eccentric positives, and work on ROI coverage / single-dual-head / threshold calibration. Do not use marker as a product and do not solve false positives by merely lowering thresholds.
+- **P2 training plan recorded at P1** — continue from the C1 checkpoint, **do not change the coordinate convention**; add hard negatives, 64×64 eccentric positives, and work on ROI coverage / single-dual-head / threshold calibration. Do not use marker as a product and do not solve false positives by merely lowering thresholds.
 
 ---
 

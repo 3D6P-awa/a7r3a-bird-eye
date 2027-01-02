@@ -1,4 +1,8 @@
-# C2_offset · A7R3A 鸟眼 AF 实验候选
+# Peregrine P2 · C2_offset | A7R3A 鸟眼 AF 实验候选
+
+**游隼系列**沿用原发布文件和校验值。本文的 `C2_offset` 对应 **Peregrine P2**，对照基线 `C1 full ep12` 对应 **Peregrine P1**。
+
+**Peregrine P2** is the series name for `C2_offset`. The `C1 full ep12` baseline is **Peregrine P1**. All original files and checksums are unchanged.
 
 [预发布 / Pre-release](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/tag/v0.2-c2-offset) · [BIN](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/bird_eye_stage74_c2_offset.bin) · [PyTorch](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/bird_eye_stage74_c2_offset.pt) · [INT16 NPZ](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/bird_eye_stage74_c2_offset_weights_int16.npz) · [SHA-256](https://github.com/3D6P-awa/a7r3a-bird-eye/releases/download/v0.2-c2-offset/SHA256SUMS-v0.2-c2-offset.txt)
 
